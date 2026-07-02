@@ -1,0 +1,48 @@
+{
+  "commandes": {
+    "total": 1850,
+    "aujourd_hui": 67,
+    "en_attente": 23,
+    "en_cours": 31,
+    "livrees": 1740,
+    "evolution": 15.8
+  },
+  "revenus": {
+    "total": 28500000,
+    "aujourd_hui": 1200000,
+    "ce_mois": 8200000,
+    "evolution": 11.2
+  },
+  "produits": {
+    "total": 340,
+    "en_rupture": 8,
+    "plus_vendus": [
+      {"id": 1, "nom": "Tomates fraîches", "ventes": 520},
+      {"id": 2, "nom": "Riz parfumé Long Grain - sac 25 kg", "ventes": 410},
+      {"id": 5, "nom": "T-shirts unis coton - carton de 50 pièces", "ventes": 380}
+    ]
+  },
+  "clients": {
+    "total": 1250,
+    "nouveaux_ce_mois": 78,
+    "actifs": 890
+  },
+  "transporteurs": {
+    "total": 8,
+    "disponibles": 4,
+    "en_livraison": 4
+  },
+  "abonnements": {
+    "total_actifs": 312,
+    "nouveaux_ce_mois": 42,
+    "taux_reabonnement": 91.3
+  },
+  "evolution_mensuelle": [
+    {"mois": "Jan", "commandes": 220, "revenus": 4200000},
+    {"mois": "Fév", "commandes": 260, "revenus": 5100000},
+    {"mois": "Mar", "commandes": 290, "revenus": 5800000},
+    {"mois": "Avr", "commandes": 310, "revenus": 6200000},
+    {"mois": "Mai", "commandes": 350, "revenus": 7000000},
+    {"mois": "Juin", "commandes": 380, "revenus": 8200000}
+  ]
+}

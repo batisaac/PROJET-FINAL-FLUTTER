@@ -1,0 +1,31 @@
+[
+  {
+    "id": 1,
+    "nom": "Transporteur Mensuel",
+    "prix": 15000,
+    "duree": "1 mois",
+    "description": "Abonnement mensuel pour transporteurs partenaires SIRA",
+    "avantages": [
+      "Accès aux courses disponibles",
+      "Géolocalisation en temps réel",
+      "Paiement sécurisé via séquestre",
+      "Support prioritaire 24/7",
+      "Statistiques et rapports"
+    ],
+    "popularite": 85
+  },
+  {
+    "id": 2,
+    "nom": "Transporteur Annuel",
+    "prix": 150000,
+    "duree": "1 an",
+    "description": "Économisez 2 mois avec l'abonnement annuel",
+    "avantages": [
+      "Tous les avantages Mensuel",
+      "2 mois offerts",
+      "Badge Partenaire Premium",
+      "Priorité sur les courses longues distances"
+    ],
+    "popularite": 42
+  }
+]

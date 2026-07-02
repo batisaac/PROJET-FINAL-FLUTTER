@@ -1,0 +1,108 @@
+[
+  {
+    "id": "CMD-2024-001",
+    "client": "Koné Ibrahim",
+    "date": "2024-12-15T10:30:00",
+    "statut": "livrée",
+    "total": 28500,
+    "articles": [
+      {"produit_id": 1, "nom": "Tomates fraîches", "quantite": 3, "prix_unitaire": 1500},
+      {"produit_id": 12, "nom": "Savon liquide en vrac — bidon 5 litres", "quantite": 2, "prix_unitaire": 8500},
+      {"produit_id": 13, "nom": "Huile de karité bio — pot de 1 kg", "quantite": 1, "prix_unitaire": 3500}
+    ],
+    "adresse_livraison": "15 Rue de la Paix, Cocody, Abidjan",
+    "transporteur_id": 2,
+    "note_livraison": null,
+    "statut_escrow": "livraison_confirmee_fonds_liberes",
+    "pays_acheteur": "Côte d'Ivoire",
+    "pays_fournisseur": "Côte d'Ivoire"
+  },
+  {
+    "id": "CMD-2024-002",
+    "client": "Traoré Mariam",
+    "date": "2024-12-16T14:00:00",
+    "statut": "en_cours",
+    "total": 141000,
+    "articles": [
+      {"produit_id": 8, "nom": "Chargeurs universels USB — carton de 50", "quantite": 1, "prix_unitaire": 45000},
+      {"produit_id": 9, "nom": "Lampe solaire portable — lot de 20", "quantite": 1, "prix_unitaire": 96000}
+    ],
+    "adresse_livraison": "8 Boulevard de la République, Marcory, Abidjan",
+    "transporteur_id": 1,
+    "note_livraison": "Laisser au gardien",
+    "statut_escrow": "fournisseur_a_expedie",
+    "pays_acheteur": "Côte d'Ivoire",
+    "pays_fournisseur": "Nigeria"
+  },
+  {
+    "id": "CMD-2024-003",
+    "client": "Kouamé Paul",
+    "date": "2024-12-17T09:15:00",
+    "statut": "preparation",
+    "total": 110000,
+    "articles": [
+      {"produit_id": 4, "nom": "Tissu pagne wax imprimé — lot de 6 yards", "quantite": 1, "prix_unitaire": 45000},
+      {"produit_id": 5, "nom": "T-shirts unis coton — carton de 50 pièces", "quantite": 1, "prix_unitaire": 65000}
+    ],
+    "adresse_livraison": "34 Rue des Écoles, Yopougon, Abidjan",
+    "transporteur_id": 3,
+    "note_livraison": null,
+    "statut_escrow": "fonds_bloques",
+    "pays_acheteur": "Côte d'Ivoire",
+    "pays_fournisseur": "Ghana"
+  },
+  {
+    "id": "CMD-2024-004",
+    "client": "N'Guessan Sophie",
+    "date": "2024-12-18T16:45:00",
+    "statut": "livrée",
+    "total": 109000,
+    "articles": [
+      {"produit_id": 1, "nom": "Tomates fraîches", "quantite": 3, "prix_unitaire": 1500},
+      {"produit_id": 16, "nom": "Ciment CPJ 42.5 — sac de 50 kg", "quantite": 10, "prix_unitaire": 5500},
+      {"produit_id": 17, "nom": "Tôle ondulée bac acier — lot de 20 plaques", "quantite": 1, "prix_unitaire": 85000}
+    ],
+    "adresse_livraison": "12 Avenue des Ternes, Plateau, Abidjan",
+    "transporteur_id": 3,
+    "note_livraison": "Code villa: 4521",
+    "statut_escrow": "livraison_confirmee_fonds_liberes",
+    "pays_acheteur": "Côte d'Ivoire",
+    "pays_fournisseur": "Côte d'Ivoire"
+  },
+  {
+    "id": "CMD-2024-005",
+    "client": "Koffi Laurent",
+    "date": "2024-12-19T11:00:00",
+    "statut": "en_cours",
+    "total": 156500,
+    "articles": [
+      {"produit_id": 19, "nom": "Pneu auto 185/65 R14 — lot de 4", "quantite": 1, "prix_unitaire": 120000},
+      {"produit_id": 20, "nom": "Huile moteur 20W50 — bidon 5 litres", "quantite": 2, "prix_unitaire": 12000},
+      {"produit_id": 21, "nom": "Plaquettes de frein avant — jeu de 4", "quantite": 1, "prix_unitaire": 8500}
+    ],
+    "adresse_livraison": "3 Rue de la Gare, Treichville, Abidjan",
+    "transporteur_id": 2,
+    "note_livraison": null,
+    "statut_escrow": "fonds_bloques",
+    "pays_acheteur": "Côte d'Ivoire",
+    "pays_fournisseur": "Bénin"
+  },
+  {
+    "id": "CMD-2024-006",
+    "client": "Yao Béatrice",
+    "date": "2024-12-20T08:30:00",
+    "statut": "preparation",
+    "total": 75000,
+    "articles": [
+      {"produit_id": 14, "nom": "Déodorants spray — carton de 48", "quantite": 1, "prix_unitaire": 36000},
+      {"produit_id": 15, "nom": "Couches bébé XXL — lot de 200", "quantite": 1, "prix_unitaire": 22000},
+      {"produit_id": 2, "nom": "Riz parfumé Long Grain — sac 25 kg", "quantite": 1, "prix_unitaire": 18000}
+    ],
+    "adresse_livraison": "56 Rue de Seine, Koumassi, Abidjan",
+    "transporteur_id": 1,
+    "note_livraison": "Sonner à l'interphone",
+    "statut_escrow": "fournisseur_a_expedie",
+    "pays_acheteur": "Côte d'Ivoire",
+    "pays_fournisseur": "Côte d'Ivoire"
+  }
+]

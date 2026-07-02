@@ -1,0 +1,41 @@
+[
+  {
+    "id": 1,
+    "nom": "Livraison Express CI",
+    "email": "contact@livraison-express.ci",
+    "telephone": "+225 01 09 08 07 06",
+    "vehicule": "Camionnette réfrigérée",
+    "capacite": 500,
+    "zone_couverture": "Abidjan et agglomération",
+    "trajet": "Abidjan → Accra",
+    "note": 4.7,
+    "statut": "disponible",
+    "position": {"lat": 5.3600, "lng": -4.0200}
+  },
+  {
+    "id": 2,
+    "nom": "Rapide Courrier",
+    "email": "service@rapide-courrier.ci",
+    "telephone": "+225 05 04 03 02 01",
+    "vehicule": "Scooter",
+    "capacite": 50,
+    "zone_couverture": "Abidjan intra-muros",
+    "trajet": "Abidjan intra-muros",
+    "note": 4.5,
+    "statut": "disponible",
+    "position": {"lat": 5.3500, "lng": -4.0100}
+  },
+  {
+    "id": 3,
+    "nom": "Translogistique CI",
+    "email": "info@translogistique.ci",
+    "telephone": "+225 07 06 05 04 03",
+    "vehicule": "Camion 20m³",
+    "capacite": 2000,
+    "zone_couverture": "Toute la Côte d'Ivoire",
+    "trajet": "Lomé → Cotonou → Lagos",
+    "note": 4.3,
+    "statut": "en_route",
+    "position": {"lat": 5.3800, "lng": -4.0300}
+  }
+]
